@@ -1,0 +1,30 @@
+# Roblox place and model files
+  # The code lives in src/ and is synced by Rojo; built places are output, not source.
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+build/
+
+# Rojo / tooling
+sourcemap.json
+
+# Wally packages (reinstall with `wally install`; keep wally.lock committed)
+Packages/
+ServerPackages/
+DevPackages/
+
+# Editor settings
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets and local config
+.env
+*.env
